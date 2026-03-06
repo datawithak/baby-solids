@@ -1,0 +1,17 @@
+{
+  "name": "Pineapple Carrot Soup",
+  "ingredients": [
+    "¼ cup pineapple chunks (fresh)",
+    "¼ cup carrots (peeled & diced)",
+    "Water"
+  ],
+  "preparation": "Boil pineapple and carrots together until soft (≈10 min). Blend with a splash of water until smooth. Cool before serving.",
+  "nutrition": {
+    "calories": 78,
+    "protein_g": 0.9,
+    "carbs_g": 19.5,
+    "fat_g": 0.2,
+    "notes": "Bromelain in pineapple aids digestion; carrots add beta‑carotene."
+  },
+  "source": "https://www.mylittlemoppet.com/pineapple-carrot-puree-recipe/"
+}

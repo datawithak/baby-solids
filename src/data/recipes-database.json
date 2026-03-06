@@ -1,0 +1,1685 @@
+[
+  {
+    "id": "apple_cinnamon_oats_6months",
+    "name": "Apple Cinnamon Oatmeal",
+    "ageMonths": 6,
+    "mealType": "BREAKFAST",
+    "ingredients": [
+      "¼ cup rolled oats",
+      "½ cup water",
+      "½ apple (peeled & diced)",
+      "¼ tsp cinnamon (optional)"
+    ],
+    "preparation": "1. Bring water to a gentle boil. 2. Add oats and reduce heat; cook, stirring occasionally, until softened (≈5 min). 3. Add diced apple and cook until tender (≈3 min). 4. If using, sprinkle a pinch of cinnamon for flavor. 5. Blend or mash to a smooth consistency, adding a splash of water if needed. 6. Cool to a safe temperature (≈37 °C) before serving. No added salt or sugar.",
+    "nutrition": {
+      "calories": 85,
+      "protein_g": 1.5,
+      "carbs_g": 20,
+      "fat_g": 0.5,
+      "notes": "Provides fiber, vitamin C, and gentle energy. Cinnamon adds flavor without sugar."
+    },
+    "source": "Adapted from Baby Foode & Healthy Mama Kris"
+  },
+  {
+    "id": "apple_cinnamon_porridge",
+    "name": "Apple Cinnamon Porridge",
+    "ageMonths": 6,
+    "mealType": "BREAKFAST",
+    "ingredients": [
+      "¼ cup rolled oats",
+      "½ apple (peeled & diced)",
+      "Water",
+      "Pinch of cinnamon (optional)"
+    ],
+    "preparation": "Cook oats in water until soft (≈5 min). Add apple pieces, cook 2‑3 min more until apples are tender. Stir in a pinch of cinnamon, blend slightly if needed, and cool before serving.",
+    "nutrition": {
+      "calories": 82,
+      "protein_g": 2.1,
+      "carbs_g": 16.5,
+      "fat_g": 0.3,
+      "notes": "Apples add fiber and vitamin C; cinnamon offers a mild flavor without sugar."
+    },
+    "source": "https://www.cookingandme.com/indian-baby-meal-plan-food-chart/"
+  },
+  {
+    "id": "banana_ghee_mash",
+    "name": "Banana & Ghee Mash",
+    "ageMonths": 6,
+    "mealType": "DINNER",
+    "ingredients": [
+      "½ ripe banana (mashed)",
+      "½ tsp ghee (clarified butter)"
+    ],
+    "preparation": "Mash banana thoroughly, stir in ghee, and mix until smooth. Serve at room temperature.",
+    "nutrition": {
+      "calories": 86,
+      "protein_g": 1.1,
+      "carbs_g": 21.5,
+      "fat_g": 3,
+      "notes": "Provides potassium and healthy fats; no added salt or sugar."
+    },
+    "source": "https://www.cookingandme.com/indian-baby-meal-plan-food-chart/"
+  },
+  {
+    "id": "banana_oatmeal_6months",
+    "name": "Banana Oatmeal Porridge",
+    "ageMonths": 6,
+    "mealType": "BREAKFAST",
+    "ingredients": [
+      "¼ cup rolled oats",
+      "½ cup water",
+      "½ ripe banana (mashed)"
+    ],
+    "preparation": "1. Bring water to a gentle boil. 2. Stir in oats and reduce heat; cook, stirring occasionally, until softened (≈5 min). 3. Add mashed banana and stir until fully incorporated; cook 1‑2 min more. 4. If desired, stir in a tiny dab of ghee for extra calories. 5. Cool to a safe temperature (≈37 °C) before serving. No added sugar or salt.",
+    "nutrition": {
+      "calories": 90,
+      "protein_g": 1.5,
+      "carbs_g": 22,
+      "fat_g": 1,
+      "notes": "Provides potassium from banana and sustained energy from oats. Naturally sweet, no added sugar."
+    },
+    "source": "Adapted from My Little Moppet & Baby Foode"
+  },
+  {
+    "id": "beetroot_puree",
+    "name": "Beetroot Puree",
+    "ageMonths": 6,
+    "mealType": "LUNCH",
+    "ingredients": [
+      "½ beetroot (peeled & diced)"
+    ],
+    "preparation": "Steam beetroot pieces until tender (≈8 min). Blend with a splash of water until smooth. Cool before serving.",
+    "nutrition": {
+      "calories": 43,
+      "protein_g": 0.9,
+      "carbs_g": 9.8,
+      "fat_g": 0.1,
+      "notes": "Rich in iron and folate; gives a naturally sweet flavor and pink colour."
+    },
+    "source": "https://www.cookingandme.com/indian-baby-meal-plan-food-chart/"
+  },
+  {
+    "id": "dalia_ghee",
+    "name": "Broken Wheat (Dalia) with Ghee",
+    "ageMonths": 6,
+    "mealType": "DINNER",
+    "ingredients": [
+      "¼ cup broken wheat (dalia)",
+      "Water",
+      "½ tsp ghee (clarified butter)"
+    ],
+    "preparation": "Rinse dalia. Cook in water until soft and porridge‑like (≈25 min). Stir in ghee, mix well, and cool before serving.",
+    "nutrition": {
+      "calories": 108,
+      "protein_g": 2.5,
+      "carbs_g": 22,
+      "fat_g": 2.8,
+      "notes": "Dalia offers fiber; ghee enhances calorie density and flavor."
+    },
+    "source": "https://www.cookingandme.com/indian-baby-meal-plan-food-chart/"
+  },
+  {
+    "id": "carrot_ghee_mash",
+    "name": "Carrot & Ghee Mash",
+    "ageMonths": 6,
+    "mealType": "DINNER",
+    "ingredients": [
+      "½ carrot (peeled & diced)",
+      "½ tsp ghee (clarified butter)"
+    ],
+    "preparation": "Steam carrot until soft (≈7 min). Mash with a fork, stir in ghee, and cool to room temperature.",
+    "nutrition": {
+      "calories": 68,
+      "protein_g": 0.9,
+      "carbs_g": 12.5,
+      "fat_g": 2.5,
+      "notes": "Ghee adds healthy fats and enhances nutrient absorption."
+    },
+    "source": "https://www.cookingandme.com/indian-baby-meal-plan-food-chart/"
+  },
+  {
+    "id": "carrot_lentil_soup",
+    "name": "Carrot-Lentil Soup",
+    "ageMonths": 6,
+    "mealType": "LUNCH",
+    "ingredients": [
+      "¼ cup split red lentils (masoor dal)",
+      "½ carrot (peeled & diced)",
+      "Water",
+      "Pinch of turmeric"
+    ],
+    "preparation": "Rinse lentils. Combine lentils, carrot, water, and turmeric in a pot. Boil until lentils and carrot are very soft (≈15 min). Blend lightly for a smoother texture, then cool.",
+    "nutrition": {
+      "calories": 85,
+      "protein_g": 5.8,
+      "carbs_g": 14,
+      "fat_g": 0.3,
+      "notes": "Red lentils supply iron and protein; carrot adds beta‑carotene."
+    },
+    "source": "https://gkfooddiary.com/homemade-baby-food-recipes-easy-indian/"
+  },
+  {
+    "id": "carrot_pumpkin_puree",
+    "name": "Carrot-Pumpkin Puree",
+    "ageMonths": 6,
+    "mealType": "LUNCH",
+    "ingredients": [
+      "½ carrot (peeled & diced)",
+      "¼ pumpkin (peeled & diced)",
+      "Water"
+    ],
+    "preparation": "Steam vegetables until tender (≈8 min). Blend with a splash of water to desired consistency. Cool before serving.",
+    "nutrition": {
+      "calories": 38,
+      "protein_g": 0.9,
+      "carbs_g": 9,
+      "fat_g": 0.1,
+      "notes": "High in beta‑carotene and vitamin A."
+    },
+    "source": "https://www.cookingandme.com/indian-baby-meal-plan-food-chart/"
+  },
+  {
+    "id": "mango_puree_mjandhungryman",
+    "name": "Mango Puree (Baby Friendly)",
+    "ageMonths": 6,
+    "mealType": "BREAKFAST",
+    "ingredients": [
+      "1 ripe mango (about 1 cup diced chunks)",
+      "Water (as needed to adjust consistency)"
+    ],
+    "preparation": "Peel and dice the mango. Place chunks in a blender or food processor. Blend until smooth, adding a splash of water if needed to reach a thin, spoonable consistency. No added sugar or salt. Serve at room temperature.",
+    "nutrition": {
+      "calories": 50,
+      "protein_g": 1,
+      "carbs_g": 12,
+      "fat_g": 0.3,
+      "notes": "High in vitamin A and vitamin C; easy to digest. Can be mixed with breast milk, formula, or yogurt."
+    },
+    "source": "https://www.mjandhungryman.com/mango-puree/"
+  },
+  {
+    "id": "masoor_dal_khichdi_baby_friendly",
+    "name": "Masoor Dal Khichdi (Baby Friendly)",
+    "ageMonths": 6,
+    "mealType": "DINNER",
+    "ingredients": [
+      "¼ cup split red lentils (masoor dal)",
+      "¼ cup short-grain rice",
+      "¼ cup mixed vegetables (carrot, beans, peas), finely chopped",
+      "3 cups water",
+      "¼ tsp turmeric",
+      "¼ tsp cumin seeds (optional)",
+      "½ tsp ghee (optional for babies > 8 months)"
+    ],
+    "preparation": "1. Rinse lentils and rice thoroughly. 2. In a pressure cooker, combine lentils, rice, water, turmeric, and optional cumin seeds. 3. Add the chopped vegetables. 4. Cook for 4‑5 whistles (or until everything is very soft). 5. Mash lightly for easier swallowing. 6. Stir in ghee (if using) and let cool to a safe temperature (≈37 °C) before serving. 7. No added salt or sugar.",
+    "nutrition": {
+      "calories": 115,
+      "protein_g": 5.5,
+      "carbs_g": 22,
+      "fat_g": 0.6,
+      "notes": "Provides plant‑based protein, iron, and fiber. The soft texture is suitable for early eaters; ghee adds healthy fats for brain development."
+    },
+    "source": "Adapted from @sehatwali_maa and @zakariyaeats Indian baby food ideas"
+  },
+  {
+    "id": "moong_dal_khichdi",
+    "name": "Moong Dal Khichdi",
+    "ageMonths": 6,
+    "mealType": "DINNER",
+    "ingredients": [
+      "¼ cup split moong dal",
+      "¼ cup short‑grain rice",
+      "Mixed vegetables (carrot, peas, beans)",
+      "Water",
+      "Pinch of turmeric"
+    ],
+    "preparation": "Rinse dal and rice. Combine with vegetables, water, and turmeric in a pressure cooker. Cook until everything is very soft (≈15 min). Mash lightly and cool.",
+    "nutrition": {
+      "calories": 115,
+      "protein_g": 5,
+      "carbs_g": 20,
+      "fat_g": 0.5,
+      "notes": "Complete balanced meal with carbs, protein, and veggies; turmeric for flavor."
+    },
+    "source": "https://gkfooddiary.com/daliya-khichadi-for-babies/"
+  },
+  {
+    "id": "dal_khichdi_baby_friendly",
+    "name": "Moong Dal Khichdi (Baby Friendly)",
+    "ageMonths": 6,
+    "mealType": "LUNCH",
+    "ingredients": [
+      "½ cup short-grain rice",
+      "½ cup split moong dal (yellow lentils)",
+      "3 cups water (adjust for desired consistency)",
+      "½ tsp ghee (clarified butter) – optional for babies >6 months",
+      "¼ cup finely grated carrot (optional, if introduced)"
+    ],
+    "preparation": "Rinse rice and dal until water runs clear. In a pressure cooker combine rice, dal, water, and optional carrot. Cook on medium heat for 4–5 whistles (or until very soft). Let pressure release naturally, open, and mash lightly. Cool to safe temperature before serving. Do not add salt, chili, or strong spices for babies.",
+    "nutrition": {
+      "calories": 463,
+      "protein_g": 16,
+      "carbs_g": 71,
+      "fat_g": 12,
+      "notes": "Rich in protein, fiber, and iron. Adjust consistency with water for babies."
+    },
+    "source": "https://www.indianhealthyrecipes.com/dal-khichdi-recipe/"
+  },
+  {
+    "id": "moong_dal_soup",
+    "name": "Moong Dal Soup",
+    "ageMonths": 6,
+    "mealType": "LUNCH",
+    "ingredients": [
+      "¼ cup split moong dal",
+      "½ cup water",
+      "Pinch of turmeric"
+    ],
+    "preparation": "Rinse dal. Boil with water and turmeric until soft (≈15 min). Mash lightly; strain if too thick. Cool before serving.",
+    "nutrition": {
+      "calories": 45,
+      "protein_g": 3.2,
+      "carbs_g": 7,
+      "fat_g": 0.2,
+      "notes": "Gentle protein source; turmeric adds anti‑inflammatory benefits."
+    },
+    "source": "https://gkfooddiary.com/homemade-baby-food-recipes-easy-indian/"
+  },
+  {
+    "id": "oats_banana",
+    "name": "Oats with Banana",
+    "ageMonths": 6,
+    "mealType": "BREAKFAST",
+    "ingredients": [
+      "¼ cup rolled oats",
+      "½ ripe banana (mashed)",
+      "Water"
+    ],
+    "preparation": "Cook oats in water until soft (≈5 min). Stir in mashed banana and heat through. Cool to safe temperature before serving.",
+    "nutrition": {
+      "calories": 78,
+      "protein_g": 2.3,
+      "carbs_g": 14,
+      "fat_g": 0.3,
+      "notes": "Provides fiber and potassium; easy to digest."
+    },
+    "source": "https://www.cookingandme.com/indian-baby-meal-plan-food-chart/"
+  },
+  {
+    "id": "pea_puree",
+    "name": "Pea Puree",
+    "ageMonths": 6,
+    "mealType": "LUNCH",
+    "ingredients": [
+      "½ cup green peas (fresh or frozen)",
+      "Water"
+    ],
+    "preparation": "Boil peas in water until tender (≈5 min). Drain and blend with a splash of water until smooth. Cool before serving.",
+    "nutrition": {
+      "calories": 72,
+      "protein_g": 4.5,
+      "carbs_g": 11,
+      "fat_g": 0.2,
+      "notes": "Peas are high in plant‑based protein and fiber; introduce early for variety."
+    },
+    "source": "https://www.cookingandme.com/indian-baby-meal-plan-food-chart/"
+  },
+  {
+    "id": "pear_mash",
+    "name": "Pear Mash",
+    "ageMonths": 6,
+    "mealType": "BREAKFAST",
+    "ingredients": [
+      "½ ripe pear (peeled & diced)"
+    ],
+    "preparation": "Steam pear pieces until very soft (≈6 min). Mash with a fork until smooth. Cool to room temperature before serving.",
+    "nutrition": {
+      "calories": 56,
+      "protein_g": 0.4,
+      "carbs_g": 14.5,
+      "fat_g": 0.1,
+      "notes": "Pear is gentle on the stomach and provides natural sweetness and vitamin C."
+    },
+    "source": "https://www.cookingandme.com/indian-baby-meal-plan-food-chart/"
+  },
+  {
+    "id": "plain_idli",
+    "name": "Plain Idli",
+    "ageMonths": 6,
+    "mealType": "BREAKFAST",
+    "ingredients": [
+      "½ cup idli rice (soaked 4‑6 hours)",
+      "Water (for steaming)"
+    ],
+    "preparation": "1. Soak the idli rice in ample water for at least 4 hours, preferably overnight. 2. Drain the soaked rice and grind it into a smooth batter using a wet grinder or blender, adding just enough water to achieve a thick but pourable consistency. 3. Transfer the batter to a clean container and let it ferment at room temperature for 8‑12 hours (this step is optional for younger babies but improves softness and digestibility). 4. Lightly grease an idli steamer plate or idli maker with ghee or a neutral oil. 5. Pour the batter into the idli molds, cover, and steam over boiling water for 10‑12 minutes, or until the idlis are fluffy and inserted toothpick comes out clean. 6. Turn off the heat and let the idlis rest for 2 minutes before removing them from the molds. 7. Cool the idlis to room temperature before serving. 8. For a baby, you may lightly mash the idli with a fork and optionally add a few drops of ghee for extra calories. 9. Serve at a safe temperature (≈37 °C).",
+    "nutrition": {
+      "calories": 42,
+      "protein_g": 1.2,
+      "carbs_g": 9.5,
+      "fat_g": 0.1,
+      "notes": "Gentle on the stomach; provides easily digestible carbohydrates. Adding a small amount of ghee adds healthy fats beneficial for brain development."
+    },
+    "source": "Traditional South Indian idli recipe adapted for babies"
+  },
+  {
+    "id": "pumpkin_dal",
+    "name": "Pumpkin Dal",
+    "ageMonths": 6,
+    "mealType": "LUNCH",
+    "ingredients": [
+      "¼ cup split moong dal",
+      "¼ cup pumpkin (peeled & diced)",
+      "Water",
+      "Pinch of turmeric"
+    ],
+    "preparation": "Rinse dal. Cook dal with pumpkin, water, and turmeric until both are soft (≈15 min). Mash lightly and cool to safe temperature.",
+    "nutrition": {
+      "calories": 92,
+      "protein_g": 4.8,
+      "carbs_g": 16,
+      "fat_g": 0.3,
+      "notes": "Pumpkin adds vitamin A; dal provides protein and fiber."
+    },
+    "source": "https://gkfooddiary.com/homemade-baby-food-recipes-easy-indian/"
+  },
+  {
+    "id": "ragi_idli_dosa",
+    "name": "Ragi Idli Dosa",
+    "ageMonths": 6,
+    "mealType": "BREAKFAST",
+    "ingredients": [
+      "¼ cup ragi flour (finger millet)",
+      "¼ cup idli rice flour",
+      "¼ cup urad dal flour (optional, for softer texture)",
+      "Water (as needed to achieve a batter consistency)",
+      "Pinch of jeera (cumin) or a few drops of lemon juice (optional, for flavor)",
+      "½ tsp ghee (for cooking)"
+    ],
+    "preparation": "1. Rinse ragi flour and rice flour together. 2. Soak the combined flours in water for 4‑6 hours (or overnight) to soften and begin natural fermentation. 3. Drain and transfer to a blender; add a little water and blend to a smooth batter (consistency similar to traditional idli batter). 4. If using urad dal flour, add it now and blend briefly. 5. Add pinch of jeera or lemon juice, mix well, and let the batter rest for another 30 minutes to develop flavor. 6. Heat a non‑stick steaming plate or idli maker; lightly grease with ghee. 7. Pour small circles of batter onto the plate and steam for 8‑10 minutes until firm and fluffy. 8. Cool slightly, then mash or cut into bite‑size pieces for the baby. 9. Serve at room temperature; optional topping of a tiny dab of ghee.",
+    "nutrition": {
+      "calories": 68,
+      "protein_g": 2.5,
+      "carbs_g": 13,
+      "fat_g": 0.6,
+      "notes": "Ragi is rich in calcium and iron; jeera aids digestion. The fermentation step improves digestibility and nutrient availability. Ensure the final texture is soft enough for the infant to swallow safely."
+    },
+    "source": "Adapted from traditional South Indian baby‑friendly idli recipe"
+  },
+  {
+    "id": "ragi_malt_milk",
+    "name": "Ragi Malt with Milk",
+    "ageMonths": 6,
+    "mealType": "BREAKFAST",
+    "ingredients": [
+      "2 tbsp ragi flour",
+      "200 ml milk (breastmilk or formula)",
+      "Water (optional)"
+    ],
+    "preparation": "Whisk ragi flour into warm milk until smooth. Heat gently on low, stirring continuously, until the mixture thickens slightly (≈5 min). Cool to lukewarm before serving.",
+    "nutrition": {
+      "calories": 78,
+      "protein_g": 2.4,
+      "carbs_g": 13.5,
+      "fat_g": 1.8,
+      "notes": "Provides calcium and iron; the malt can be introduced gradually."
+    },
+    "source": "https://www.cookingandme.com/indian-baby-meal-plan-food-chart/"
+  },
+  {
+    "id": "ragi_porridge",
+    "name": "Ragi Porridge",
+    "ageMonths": 6,
+    "mealType": "BREAKFAST",
+    "ingredients": [
+      "¼ cup ragi flour (finger millet)",
+      "½ cup water",
+      "¼ cup milk (breast milk, formula, or whole milk if baby is >12 months)",
+      "½ tsp ghee (optional, for extra calories and flavor)",
+      "Pinch of cardamom (optional, aids digestion)"
+    ],
+    "preparation": "1. Rinse the ragi flour briefly under running water. 2. In a saucepan, bring the water to a gentle boil. 3. Whisk the ragi flour into the boiling water gradually, ensuring a smooth consistency without lumps. 4. Reduce the heat to low, add milk, and continue stirring for 5‑7 minutes until the porridge thickens and becomes smooth. 5. Stir in ghee and optional cardamom for added flavor and nutrition. 6. Allow the porridge to cool to a safe temperature (≈37 °C) before serving to the baby. 7. Optional: top with a tiny drizzle of extra ghee or a pinch of finely grated fruit for variety.",
+    "nutrition": {
+      "calories": 92,
+      "protein_g": 2.8,
+      "carbs_g": 18.5,
+      "fat_g": 2.8,
+      "notes": "Provides calcium, iron, and fiber. Ghee adds healthy fats; cardamom supports digestion. Adjust consistency with more water or milk as needed."
+    },
+    "source": "Adapted from Indian baby food guidelines"
+  },
+  {
+    "id": "rice_moong_dal_congee",
+    "name": "Rice-Moong Dal Congee",
+    "ageMonths": 6,
+    "mealType": "DINNER",
+    "ingredients": [
+      "¼ cup short‑grain rice",
+      "¼ cup split moong dal",
+      "Water"
+    ],
+    "preparation": "Rinse rice & dal together. Cook in ample water, stirring occasionally, until porridge‑like (≈30 min). Cool to safe temperature before serving.",
+    "nutrition": {
+      "calories": 68,
+      "protein_g": 2.5,
+      "carbs_g": 12,
+      "fat_g": 0.2,
+      "notes": "Balanced carb‑protein combo; easy to digest."
+    },
+    "source": "https://gkfooddiary.com/homemade-baby-food-recipes-easy-indian/"
+  },
+  {
+    "id": "rice_porridge",
+    "name": "Simple Rice Porridge",
+    "ageMonths": 6,
+    "mealType": "DINNER",
+    "ingredients": [
+      "¼ cup short‑grain rice",
+      "Water"
+    ],
+    "preparation": "Rinse rice. Cook with ample water, stirring occasionally, until the mixture reaches a porridge‑like consistency (≈20 min). Cool to safe temperature before serving.",
+    "nutrition": {
+      "calories": 66,
+      "protein_g": 0.9,
+      "carbs_g": 14.5,
+      "fat_g": 0.1,
+      "notes": "Gentle on the stomach; provides easily digestible carbohydrates."
+    },
+    "source": "https://www.cookingandme.com/indian-baby-meal-plan-food-chart/"
+  },
+  {
+    "id": "soft_cooked_beans_rice",
+    "name": "Soft Cooked Beans & Rice",
+    "ageMonths": 6,
+    "mealType": "DINNER",
+    "ingredients": [
+      "¼ cup short‑grain rice",
+      "¼ cup split moong dal (or any soft bean)",
+      "Water"
+    ],
+    "preparation": "Rinse rice and dal. Cook together with water until both are very soft and the mixture is mashable (≈30 min). Mash lightly and cool to safe temperature.",
+    "nutrition": {
+      "calories": 102,
+      "protein_g": 4.2,
+      "carbs_g": 19,
+      "fat_g": 0.3,
+      "notes": "Combines plant protein with carbs; easy to digest for babies."
+    },
+    "source": "https://gkfooddiary.com/homemade-baby-food-recipes-easy-indian/"
+  },
+  {
+    "id": "sweet_potato_lentil_stew",
+    "name": "Sweet Potato & Lentil Stew",
+    "ageMonths": 6,
+    "mealType": "LUNCH",
+    "ingredients": [
+      "¼ cup split moong dal",
+      "½ sweet potato (peeled & cubed)",
+      "Water",
+      "Pinch of cumin"
+    ],
+    "preparation": "Rinse lentils. In a pot, combine lentils, sweet potato, water, and cumin. Boil until everything is very soft (≈20 min). Mash lightly for easier swallowing and cool.",
+    "nutrition": {
+      "calories": 102,
+      "protein_g": 5.2,
+      "carbs_g": 18.5,
+      "fat_g": 0.4,
+      "notes": "Combines complex carbs with plant protein; cumin aids digestion."
+    },
+    "source": "https://gkfooddiary.com/daliya-khichadi-for-babies/"
+  },
+  {
+    "id": "sweet_potato_mash",
+    "name": "Sweet Potato Mash",
+    "ageMonths": 6,
+    "mealType": "DINNER",
+    "ingredients": [
+      "½ sweet potato (peeled & cubed)"
+    ],
+    "preparation": "Steam or boil sweet potato until soft (≈10 min). Mash with a fork; no added salt.",
+    "nutrition": {
+      "calories": 56,
+      "protein_g": 0.8,
+      "carbs_g": 13.5,
+      "fat_g": 0.1,
+      "notes": "Rich in vitamin C and potassium."
+    },
+    "source": "https://www.cookingandme.com/indian-baby-meal-plan-food-chart/"
+  },
+  {
+    "id": "sweet_potato_puree_monikablends",
+    "name": "Sweet Potato Puree (Baby Friendly)",
+    "ageMonths": 6,
+    "mealType": "DINNER",
+    "ingredients": [
+      "½ sweet potato (peeled & cubed)"
+    ],
+    "preparation": "Steam or boil the sweet potato until very soft (≈8 min). Mash with a fork or blend until smooth. Add a splash of water if needed to reach a thin consistency. Cool to safe temperature before serving. No added salt or sugar.",
+    "nutrition": {
+      "calories": 56,
+      "protein_g": 0.8,
+      "carbs_g": 13.5,
+      "fat_g": 0.1,
+      "notes": "Rich in vitamin C and potassium; naturally sweet, suitable for early introduction."
+    },
+    "source": "Generic recipe (attributed to @monikablends)"
+  },
+  {
+    "id": "zucchini_puree",
+    "name": "Zucchini Puree",
+    "ageMonths": 6,
+    "mealType": "LUNCH",
+    "ingredients": [
+      "½ zucchini (peeled & diced)"
+    ],
+    "preparation": "Steam zucchini pieces until tender (≈5 min). Blend with a splash of water until smooth. Cool before serving.",
+    "nutrition": {
+      "calories": 17,
+      "protein_g": 0.6,
+      "carbs_g": 3.5,
+      "fat_g": 0.1,
+      "notes": "Zucchini is hydrating and provides vitamin K and vitamin C."
+    },
+    "source": "https://www.cookingandme.com/indian-baby-meal-plan-food-chart/"
+  },
+  {
+    "id": "apple_cinnamon_oats_7months",
+    "name": "Apple Cinnamon Oatmeal (7‑Month)",
+    "ageMonths": 7,
+    "mealType": "BREAKFAST",
+    "ingredients": [
+      "¼ cup rolled oats",
+      "½ cup water",
+      "½ apple (peeled & diced)",
+      "¼ tsp cinnamon (optional, ensure no added sugar)"
+    ],
+    "preparation": "1. Bring water to a gentle boil. 2. Add oats and reduce heat; cook, stirring occasionally, until softened (≈5 min). 3. Add diced apple and cook until tender (≈3 min). 4. Sprinkle a pinch of cinnamon for flavor; stir well. 5. Blend or mash to a smooth consistency, adding a splash of water if needed. 6. Cool to a safe temperature (≈37 °C) before serving. No added salt or sugar.",
+    "nutrition": {
+      "calories": 85,
+      "protein_g": 1.5,
+      "carbs_g": 20,
+      "fat_g": 0.5,
+      "notes": "Provides fiber, vitamin C, and gentle energy. Cinnamon adds flavor without sugar."
+    },
+    "source": "Adapted from Baby Foode & Healthy Mama Kris"
+  },
+  {
+    "id": "banana_mango_smoothie",
+    "name": "Banana Mango Smoothie",
+    "ageMonths": 7,
+    "mealType": "BREAKFAST",
+    "ingredients": [
+      "½ ripe banana",
+      "½ cup mango pulp (fresh or frozen, thawed)",
+      "¼ cup milk (breast milk, formula, or whole milk)",
+      "¼ tsp ghee (optional)"
+    ],
+    "preparation": "1. Peel and mash banana in a bowl. 2. Add mango pulp and milk; blend or mash until smooth. 3. If using, stir in ghee for extra calories. 4. Ensure the mixture is smooth and free of chunks. 5. Serve at a safe temperature (≈37 °C).",
+    "nutrition": {
+      "calories": 105,
+      "protein_g": 1.8,
+      "carbs_g": 25,
+      "fat_g": 2.5,
+      "notes": "Rich in vitamin A, vitamin C, potassium, and natural sugars. No added sugar; natural sweetness from fruits."
+    },
+    "source": "Adapted from @zakariyaeats fruit puree ideas"
+  },
+  {
+    "id": "carrot_sooji_upma",
+    "name": "Carrot Sooji Upma",
+    "ageMonths": 7,
+    "mealType": "BREAKFAST",
+    "ingredients": [
+      "¼ cup suji (semolina)",
+      "½ cup water",
+      "½ cup finely grated carrot",
+      "¼ tsp ghee",
+      "Pinch of cumin (optional)"
+    ],
+    "preparation": "1. Bring water to a boil. 2. Sprinkle suji gradually while stirring to avoid lumps; cook on low heat for 3‑4 min until thickened. 3. Add grated carrot and continue cooking for 2 min until carrot is soft. 4. Stir in ghee and optional cumin; mix well. 5. Cool to a safe temperature (≈37 °C) before serving. No added salt or sugar.",
+    "nutrition": {
+      "calories": 95,
+      "protein_g": 2.5,
+      "carbs_g": 18,
+      "fat_g": 2.5,
+      "notes": "Carrot adds beta‑carotene and fiber; semolina provides energy. Ensure carrot is finely grated for easy chewing."
+    },
+    "source": "Adapted from @sehatwali_maa Indian baby food ideas"
+  },
+  {
+    "id": "egg_yolk_vegetable_poha",
+    "name": "Egg Yolk & Vegetable Poha",
+    "ageMonths": 7,
+    "mealType": "BREAKFAST",
+    "ingredients": [
+      "¼ cup poha (flattened rice)",
+      "1 large egg yolk",
+      "¼ cup mixed vegetables (carrot, peas, beans), finely chopped",
+      "¼ tsp ghee",
+      "¼ tsp cumin seeds (optional)"
+    ],
+    "preparation": "1. Rinse poha and soak in water for 5 min; drain. 2. In a pan, heat ghee, add cumin seeds (if using) and sauté for 30 s. 3. Add chopped vegetables and cook until soft (≈3‑4 min). 4. Add poha and water; cook until poha is soft (≈5 min). 5. In a separate small pan, gently scramble the egg yolk until fully cooked (no runny). 6. Mix the cooked yolk into the poha‑vegetable mixture, stir well. 7. Cool to a safe temperature (≈37 °C) before serving. No added salt or sugar.",
+    "nutrition": {
+      "calories": 115,
+      "protein_g": 6.8,
+      "carbs_g": 20,
+      "fat_g": 4.5,
+      "notes": "Egg yolk provides choline and healthy fats; vegetables add vitamins. Ensure yolk is completely cooked."
+    },
+    "source": "Adapted from @zakariyaeats protein‑rich ideas"
+  },
+  {
+    "id": "lentil_vegetable_soup",
+    "name": "Lentil-Vegetable Soup",
+    "ageMonths": 7,
+    "mealType": "DINNER",
+    "ingredients": [
+      "¼ cup red lentils (masoor dal)",
+      "Mixed veggies (zucchini, carrot)",
+      "Water",
+      "Pinch of cumin"
+    ],
+    "preparation": "Rinse lentils. Boil with veggies, water, and cumin until lentils are soft (≈15 min). Mash slightly; cool.",
+    "nutrition": {
+      "calories": 78,
+      "protein_g": 5.5,
+      "carbs_g": 12,
+      "fat_g": 0.3,
+      "notes": "Iron from lentils; cumin aids digestion."
+    },
+    "source": "https://gkfooddiary.com/homemade-cerelac-for-babies-sathu-maavu/"
+  },
+  {
+    "id": "mango_rice_porridge",
+    "name": "Mango-Rice Porridge",
+    "ageMonths": 7,
+    "mealType": "DINNER",
+    "ingredients": [
+      "¼ cup short‑grain rice",
+      "½ cup water",
+      "½ ripe mango (pureed)"
+    ],
+    "preparation": "Cook rice in water until soft and porridge‑like. Stir in mango puree; heat briefly. Cool to safe temperature.",
+    "nutrition": {
+      "calories": 95,
+      "protein_g": 1.8,
+      "carbs_g": 23,
+      "fat_g": 0.2,
+      "notes": "Natural sweetness; vitamin A from mango."
+    },
+    "source": "https://gkfooddiary.com/idiyappam-for-babies/"
+  },
+  {
+    "id": "mixed_dal_vegetables_lunch",
+    "name": "Mixed Dal with Vegetables (Lunch)",
+    "ageMonths": 7,
+    "mealType": "LUNCH",
+    "ingredients": [
+      "¼ cup split moong dal",
+      "¼ cup water",
+      "¼ cup mixed vegetables (carrot, beans, peas), finely chopped",
+      "¼ tsp cumin seeds",
+      "¼ tsp ghee"
+    ],
+    "preparation": "1. Rinse dal thoroughly. 2. In a saucepan, combine dal, water, and cumin seeds; bring to a boil. 3. Add mixed vegetables and continue cooking until dal and vegetables are very soft (≈15 min). 4. Mash lightly for easier swallowing. 5. Stir in ghee and mix well. 6. Cool to a safe temperature (≈37 °C) before serving. No added salt or sugar.",
+    "nutrition": {
+      "calories": 100,
+      "protein_g": 5.5,
+      "carbs_g": 18,
+      "fat_g": 1.2,
+      "notes": "Provides plant‑based protein, fiber, and vitamins from vegetables. Cumin aids digestion."
+    },
+    "source": "Adapted from @sehatwali_maa Indian baby food recipes"
+  },
+  {
+    "id": "multi_grain_porridge",
+    "name": "Multi‑Grain Porridge",
+    "ageMonths": 7,
+    "mealType": "BREAKFAST",
+    "ingredients": [
+      "¼ cup ragi flour (finger millet)",
+      "¼ cup wheat flour (whole grain)",
+      "¼ cup split moong dal (yellow lentils)",
+      "1 cup water",
+      "½ cup milk (breast milk, formula, or whole milk if >12 months)",
+      "¼ tsp ghee",
+      "Pinch of cardamom (optional)"
+    ],
+    "preparation": "1. Rinse dal and flours briefly. 2. In a saucepan, bring water to a gentle boil. 3. Whisk in ragi flour, wheat flour, and moong dal, stirring continuously to avoid lumps. 4. Reduce heat and simmer, stirring often, until the mixture thickens (≈10 min). 5. Add milk and continue cooking for another 3‑5 min until smooth. 6. Stir in ghee and optional cardamom; mix well. 7. Cool to a safe temperature (≈37 °C) before serving. No added salt or sugar.",
+    "nutrition": {
+      "calories": 118,
+      "protein_g": 4.8,
+      "carbs_g": 22,
+      "fat_g": 3.2,
+      "notes": "Provides iron (dal), calcium (ragi), and complex carbs (wheat). Cardamom aids digestion. Adjust thickness with water or milk as needed."
+    },
+    "source": "Adapted from @sehatwali_maa and @zakariyaeats Indian baby food ideas"
+  },
+  {
+    "id": "oats_apple_puree",
+    "name": "Oats with Apple Puree",
+    "ageMonths": 7,
+    "mealType": "BREAKFAST",
+    "ingredients": [
+      "¼ cup rolled oats",
+      "½ apple (peeled & diced)",
+      "Water"
+    ],
+    "preparation": "Cook oats in water until soft (≈5 min). Blend apple separately, then stir into oats. Serve warm.",
+    "nutrition": {
+      "calories": 72,
+      "protein_g": 2.2,
+      "carbs_g": 15,
+      "fat_g": 0.3,
+      "notes": "Soluble fiber from oats; vitamin C from apple."
+    },
+    "source": "https://www.cookingandme.com/indian-baby-meal-plan-food-chart/"
+  },
+  {
+    "id": "paneer_scramble",
+    "name": "Paneer Scramble",
+    "ageMonths": 7,
+    "mealType": "LUNCH",
+    "ingredients": [
+      "¼ cup paneer (soft, unsalted)",
+      "Spinach leaves (finely chopped)",
+      "Water"
+    ],
+    "preparation": "Crumble paneer. Steam spinach until wilted. Mix together with a splash of water; heat gently until warm.",
+    "nutrition": {
+      "calories": 60,
+      "protein_g": 7,
+      "carbs_g": 2,
+      "fat_g": 2.5,
+      "notes": "Calcium‑rich; ensure paneer is fully softened for easy chewing."
+    },
+    "source": "https://gkfooddiary.com/steamed-dosa-for-babies/"
+  },
+  {
+    "id": "poha_moong_dal",
+    "name": "Poha with Moong Dal",
+    "ageMonths": 7,
+    "mealType": "BREAKFAST",
+    "ingredients": [
+      "¼ cup poha (flattened rice)",
+      "¼ cup split moong dal",
+      "½ cup water",
+      "¼ cup mixed vegetables (carrot, beans, peas), finely chopped",
+      "¼ tsp cumin seeds",
+      "¼ tsp ghee"
+    ],
+    "preparation": "1. Rinse poha and moong dal. 2. Soak poha in water for 5 min, then drain. 3. In a pan, heat ghee, add cumin seeds and let them sizzle. 4. Add vegetables and sauté for 2 min. 5. Add poha, moong dal, and water; bring to a gentle boil. 6. Cook until poha and dal are very soft (≈10‑12 min). 7. Mash lightly for easier swallowing and cool to safe temperature. No added salt or sugar.",
+    "nutrition": {
+      "calories": 110,
+      "protein_g": 5.2,
+      "carbs_g": 22,
+      "fat_g": 1.8,
+      "notes": "Poha provides carbohydrates; moong dal adds plant protein and iron. Cumin aids digestion."
+    },
+    "source": "Adapted from @sehatwali_maa and @zakariyaeats"
+  },
+  {
+    "id": "ragi_banana_pancakes",
+    "name": "Ragi-Banana Pancakes",
+    "ageMonths": 7,
+    "mealType": "BREAKFAST",
+    "ingredients": [
+      "2 tbsp ragi flour",
+      "½ ripe banana (mashed)",
+      "Water",
+      "A pinch of cinnamon (optional)"
+    ],
+    "preparation": "Mix ragi flour, mashed banana, and water to a batter. Cook small pancakes on a non‑stick skillet (≈2 min each side). Cool before serving.",
+    "nutrition": {
+      "calories": 85,
+      "protein_g": 2.5,
+      "carbs_g": 18,
+      "fat_g": 0.4,
+      "notes": "Potassium from banana; ragi adds calcium."
+    },
+    "source": "https://gkfooddiary.com/ragi-pancakes-recipe-for-babies-toddlers-and-kids/"
+  },
+  {
+    "id": "vegetable_dalia_khichdi",
+    "name": "Vegetable Dalia Khichdi",
+    "ageMonths": 7,
+    "mealType": "LUNCH",
+    "ingredients": [
+      "¼ cup broken wheat (dalia)",
+      "¼ cup split moong dal",
+      "Mixed veggies (carrot, peas, beans)",
+      "Water",
+      "Pinch of turmeric"
+    ],
+    "preparation": "Rinse dalia & dal. Pressure‑cook with veggies, turmeric, and water until everything is very soft (≈15 min). Mash lightly; cool.",
+    "nutrition": {
+      "calories": 105,
+      "protein_g": 4.5,
+      "carbs_g": 20,
+      "fat_g": 0.5,
+      "notes": "Complete meal with carbs, protein, and veggies; turmeric for flavor."
+    },
+    "source": "https://gkfooddiary.com/daliya-khichadi-for-babies/"
+  },
+  {
+    "id": "vegetable_dalia_khichdi_dinner",
+    "name": "Vegetable Dalia Khichdi (Dinner)",
+    "ageMonths": 7,
+    "mealType": "DINNER",
+    "ingredients": [
+      "¼ cup broken wheat (dalia)",
+      "¼ cup split moong dal",
+      "¼ cup mixed vegetables (carrot, beans, peas)",
+      "3 cups water",
+      "¼ tsp turmeric",
+      "¼ tsp cumin seeds",
+      "½ tsp ghee"
+    ],
+    "preparation": "1. Rinse dalia and dal. 2. In a pressure cooker, combine dalia, dal, vegetables, water, turmeric, and cumin seeds. 3. Cook for 4‑5 whistles (or until very soft). 4. Mash lightly for easier swallowing. 5. Stir in ghee and mix well. 6. Cool to a safe temperature (≈37 °C) before serving. No added salt or sugar.",
+    "nutrition": {
+      "calories": 120,
+      "protein_g": 5.2,
+      "carbs_g": 22,
+      "fat_g": 1,
+      "notes": "Balanced meal with carbs, protein, and vegetables; turmeric provides anti‑inflammatory benefits."
+    },
+    "source": "Adapted from @sehatwali_maa and @zakariyaeats Indian baby food ideas"
+  },
+  {
+    "id": "vegetable_dosa",
+    "name": "Vegetable Dosa",
+    "ageMonths": 7,
+    "mealType": "BREAKFAST",
+    "ingredients": [
+      "¼ cup rice",
+      "¼ cup urad dal",
+      "Finely grated carrot & spinach",
+      "Water"
+    ],
+    "preparation": "Soak rice & dal 30 min. Grind to a smooth batter. Mix in veggies. Ladle thin circles onto a non‑stick pan; cook until surface sets, flip briefly. Cool and cut into bite‑size pieces.",
+    "nutrition": {
+      "calories": 80,
+      "protein_g": 3,
+      "carbs_g": 13.5,
+      "fat_g": 0.3,
+      "notes": "Introduces grain combo; veggies add fiber."
+    },
+    "source": "https://gkfooddiary.com/vegetables-dosa-for-babies-toddlers/"
+  },
+  {
+    "id": "vegetable_idli",
+    "name": "Vegetable Mini Idli",
+    "ageMonths": 7,
+    "mealType": "BREAKFAST",
+    "ingredients": [
+      "¼ cup idli rice (soaked 4‑6 h)",
+      "¼ cup urad dal flour",
+      "¼ cup finely grated carrot",
+      "¼ cup finely grated cucumber",
+      "Water (as needed)",
+      "Pinch of jeera (optional)",
+      "½ tsp ghee (for greasing)"
+    ],
+    "preparation": "1. Soak idli rice and urad dal together for 4‑6 hours; drain. 2. Grind to a smooth batter, adding water as needed. 3. Stir in grated carrot and cucumber; add a pinch of jeera if desired. 4. Lightly grease an idli steamer with ghee. 5. Pour batter into idli molds (≈¼ cup each) and steam for 10‑12 min until fluffy. 6. Cool slightly, then remove and mash or cut into bite‑size pieces. 7. Serve at room temperature; optional drizzle of ghee.",
+    "nutrition": {
+      "calories": 85,
+      "protein_g": 3.2,
+      "carbs_g": 15,
+      "fat_g": 1.5,
+      "notes": "Vegetables add vitamin A and fiber; fermentation improves digestibility. Ensure idli is fully cooked and soft."
+    },
+    "source": "Adapted from traditional South Indian idli recipe with veggies"
+  },
+  {
+    "id": "baby_power_omelet",
+    "name": "Baby Power Veggie Omelet",
+    "ageMonths": 8,
+    "mealType": "BREAKFAST",
+    "ingredients": [
+      "1 large egg",
+      "1 teaspoon butter (unsalted)",
+      "1 tablespoon finely chopped spinach",
+      "1 teaspoon finely chopped onion (optional, if introduced)",
+      "Pinch of nutritional yeast (optional, for flavor)"
+    ],
+    "preparation": "Melt butter in a non-stick pan over low heat. Add onion (if using) and sauté until soft. Add spinach and cook until wilted. Beat the egg in a bowl, pour into the pan, and scramble gently until fully cooked. Cool to safe temperature before serving. Optional: sprinkle a pinch of nutritional yeast for extra B-vitamins. Ensure no added salt or strong spices.",
+    "nutrition": {
+      "calories": 110,
+      "protein_g": 7,
+      "carbs_g": 2,
+      "fat_g": 9,
+      "notes": "Provides protein and iron from egg and spinach. Nutritional yeast adds B-vitamins. No added salt."
+    },
+    "source": "https://www.ahealthysliceoflife.com/2012/07/11/munchkin-meals-breakfast/"
+  },
+  {
+    "id": "bajra_moong_dal_khichdi",
+    "name": "Bajra Moong Dal Khichdi",
+    "ageMonths": 8,
+    "mealType": "DINNER",
+    "ingredients": [
+      "¼ cup bajra (pearl millet) flour",
+      "¼ cup split moong dal",
+      "Mixed vegetables (carrot, beans, peas)",
+      "Water",
+      "Pinch of turmeric"
+    ],
+    "preparation": "Rinse bajra flour and dal. Cook together with vegetables, water, and turmeric until everything is very soft (≈20 min). Mash lightly and cool.",
+    "nutrition": {
+      "calories": 110,
+      "protein_g": 5.5,
+      "carbs_g": 22,
+      "fat_g": 0.6,
+      "notes": "High in fiber and plant protein; turmeric adds anti‑inflammatory benefits."
+    },
+    "source": "https://www.mylittlemoppet.com/bajra-moong-dal-khichdi-recipe/"
+  },
+  {
+    "id": "green_peas_potato_puree",
+    "name": "Green Peas Potato Puree",
+    "ageMonths": 8,
+    "mealType": "LUNCH",
+    "ingredients": [
+      "¼ cup green peas (fresh or frozen)",
+      "½ small potato (peeled & diced)",
+      "Water"
+    ],
+    "preparation": "Boil peas and potato together until tender (≈8 min). Drain and blend with a splash of water until smooth. Cool before serving.",
+    "nutrition": {
+      "calories": 85,
+      "protein_g": 3.4,
+      "carbs_g": 19,
+      "fat_g": 0.1,
+      "notes": "Provides plant protein, fiber, and vitamin C."
+    },
+    "source": "https://www.mylittlemoppet.com/green-peas-and-potato-puree-for-babies/"
+  },
+  {
+    "id": "jowar_porridge",
+    "name": "Jowar Porridge",
+    "ageMonths": 8,
+    "mealType": "BREAKFAST",
+    "ingredients": [
+      "¼ cup jowar (sorghum) flour",
+      "2 cups water",
+      "Pinch of jaggery (optional)"
+    ],
+    "preparation": "Boil water, gradually whisk in jowar flour until smooth. Cook on low heat, stirring continuously, until thickened (≈10 min). Optional: add a pinch of jaggery for mild sweetness. Cool to safe temperature before serving.",
+    "nutrition": {
+      "calories": 80,
+      "protein_g": 2.5,
+      "carbs_g": 18,
+      "fat_g": 0.5,
+      "notes": "Good source of iron and fiber."
+    },
+    "source": "https://www.mylittlemoppet.com/sorghum-jowar-porridge-recipe-babies/"
+  },
+  {
+    "id": "raagi_wheat_sheera",
+    "name": "Ragi Wheat Sheera",
+    "ageMonths": 8,
+    "mealType": "DINNER",
+    "ingredients": [
+      "2 tbsp ragi flour",
+      "1 tbsp wheat flour",
+      "200 ml milk (breastmilk or formula)",
+      "½ tsp ghee",
+      "Pinch of cardamom (optional)"
+    ],
+    "preparation": "Whisk ragi and wheat flour into warm milk until smooth. Heat gently, stirring continuously, until the mixture thickens (≈5 min). Stir in ghee and cardamom, mix well, and cool to lukewarm before serving.",
+    "nutrition": {
+      "calories": 95,
+      "protein_g": 3.2,
+      "carbs_g": 16.5,
+      "fat_g": 2.8,
+      "notes": "Provides calcium and energy; cardamom adds a gentle flavor."
+    },
+    "source": "https://www.mylittlemoppet.com/ragi-wheat-sheera-recipe-babies/"
+  },
+  {
+    "id": "strawberry_banana_puree",
+    "name": "Strawberry Banana Puree",
+    "ageMonths": 8,
+    "mealType": "BREAKFAST",
+    "ingredients": [
+      "½ cup strawberries (fresh or frozen)",
+      "½ ripe banana",
+      "Water (as needed)"
+    ],
+    "preparation": "Steam strawberries until soft (≈5 min). Mash banana separately. Blend strawberries with a splash of water until smooth, then mix in mashed banana. Adjust consistency with water if needed. Serve at room temperature.",
+    "nutrition": {
+      "calories": 75,
+      "protein_g": 1.2,
+      "carbs_g": 18.5,
+      "fat_g": 0.2,
+      "notes": "Rich in vitamin C and potassium; natural sweetness eliminates need for added sugar."
+    },
+    "source": "https://www.mylittlemoppet.com/strawberry-banana-puree-for-babies/"
+  },
+  {
+    "id": "tomato_khichdi",
+    "name": "Tomato Khichdi",
+    "ageMonths": 8,
+    "mealType": "LUNCH",
+    "ingredients": [
+      "¼ cup short‑grain rice",
+      "¼ cup split moong dal",
+      "2 small tomatoes (chopped)",
+      "Water",
+      "Pinch of turmeric"
+    ],
+    "preparation": "Rinse rice and dal. Combine with tomatoes, water, and turmeric in a pressure cooker. Cook until everything is very soft (≈15 min). Mash lightly and cool to safe temperature.",
+    "nutrition": {
+      "calories": 115,
+      "protein_g": 5,
+      "carbs_g": 20,
+      "fat_g": 0.5,
+      "notes": "Balanced meal with carbs, protein, and lycopene from tomatoes."
+    },
+    "source": "https://www.mylittlemoppet.com/tomato-khichdi-recipe-babies/"
+  },
+  {
+    "id": "egg_yolk_scramble",
+    "name": "Egg Yolk Scramble",
+    "ageMonths": 9,
+    "mealType": "BREAKFAST",
+    "ingredients": [
+      "2 egg yolks",
+      "¼ cup milk (breastmilk or formula)",
+      "½ tsp ghee"
+    ],
+    "preparation": "Whisk egg yolks with milk. Heat ghee in a non‑stick pan, pour in the mixture, and scramble gently until fully cooked. Cool to safe temperature before serving.",
+    "nutrition": {
+      "calories": 95,
+      "protein_g": 6.8,
+      "carbs_g": 1.2,
+      "fat_g": 4.5,
+      "notes": "Excellent source of choline and healthy fats; ensure yolk is fully cooked."
+    },
+    "source": "https://www.mylittlemoppet.com/egg-yolk-scramble-for-babies/"
+  },
+  {
+    "id": "flavored_pongal",
+    "name": "Flavored Pongal",
+    "ageMonths": 9,
+    "mealType": "BREAKFAST",
+    "ingredients": [
+      "¼ cup rice",
+      "¼ cup split moong dal",
+      "Water",
+      "Pinch of cumin",
+      "Pinch of black pepper",
+      "½ tsp ghee"
+    ],
+    "preparation": "Rinse rice and dal. Cook with water, cumin, and pepper until soft (≈15 min). Finish with ghee, mix well, and cool.",
+    "nutrition": {
+      "calories": 115,
+      "protein_g": 5,
+      "carbs_g": 20,
+      "fat_g": 0.6,
+      "notes": "Warm spices aid digestion; ghee adds calorie density."
+    },
+    "source": "https://www.mylittlemoppet.com/flavored-pongal-recipe-babies/"
+  },
+  {
+    "id": "green_gram_wheat_porridge",
+    "name": "Green Gram Wheat Porridge",
+    "ageMonths": 9,
+    "mealType": "LUNCH",
+    "ingredients": [
+      "¼ cup split moong dal",
+      "¼ cup wheat flour",
+      "Water"
+    ],
+    "preparation": "Rinse dal and flour. Cook together with water, stirring often, until thickened (≈15 min). Cool to safe temperature.",
+    "nutrition": {
+      "calories": 100,
+      "protein_g": 5.8,
+      "carbs_g": 18,
+      "fat_g": 0.4,
+      "notes": "Combines two grains for complete amino‑acid profile."
+    },
+    "source": "https://www.mylittlemoppet.com/green-gram-wheat-porridge-recipe/"
+  },
+  {
+    "id": "mashed_sweet_potato_murumba",
+    "name": "Mashed Sweet Potato + Murmura Powder",
+    "ageMonths": 9,
+    "mealType": "DINNER",
+    "ingredients": [
+      "½ sweet potato (peeled & cubed)",
+      "½ tsp murmura (puffed rice)"
+    ],
+    "preparation": "Steam sweet potato until tender (≈8 min). Mash and mix in murmura powder. Cool before serving.",
+    "nutrition": {
+      "calories": 95,
+      "protein_g": 1,
+      "carbs_g": 22,
+      "fat_g": 0.1,
+      "notes": "Natural sweetness with added fiber from murmura."
+    },
+    "source": "https://www.mylittlemoppet.com/sweet-potato-murmura-recipe/"
+  },
+  {
+    "id": "mixed_dal_suji_vegetables",
+    "name": "Mixed Dal with Suji and Vegetables",
+    "ageMonths": 9,
+    "mealType": "LUNCH",
+    "ingredients": [
+      "¼ cup split moong dal",
+      "¼ cup suji",
+      "¼ cup mixed vegetables (carrot, peas, beans), finely chopped",
+      "2 cups water",
+      "¼ tsp cumin",
+      "¼ tsp ghee"
+    ],
+    "preparation": "1. Rinse dal and suji. 2. In a pressure cooker, combine dal, suji, water, cumin, and vegetables. 3. Cook for 4 whistles (or until very soft). 4. Mash lightly for easier swallowing. 5. Stir in ghee and cool to safe temperature. 6. No added salt or sugar.",
+    "nutrition": {
+      "calories": 130,
+      "protein_g": 6,
+      "carbs_g": 22,
+      "fat_g": 1.5,
+      "notes": "Balanced meal with protein, carbs, and veggies; cumin aids digestion."
+    },
+    "source": "Adapted from @sehatwali_maa and @zakariyaeats"
+  },
+  {
+    "id": "steamed_apple_murmura",
+    "name": "Steamed Apple + Murmura Powder",
+    "ageMonths": 9,
+    "mealType": "DINNER",
+    "ingredients": [
+      "½ apple (peeled & diced)",
+      "½ tsp murmura (puffed rice)"
+    ],
+    "preparation": "Steam apple pieces until soft (≈6 min). Cool, then mix in murmura powder. Serve at room temperature.",
+    "nutrition": {
+      "calories": 70,
+      "protein_g": 0.8,
+      "carbs_g": 18,
+      "fat_g": 0.1,
+      "notes": "Light snack; murmura adds gentle crunch and fiber."
+    },
+    "source": "https://www.mylittlemoppet.com/apple-murmura-powder-recipe/"
+  },
+  {
+    "id": "suji_makhana_porridge",
+    "name": "Suji Makhana Porridge",
+    "ageMonths": 9,
+    "mealType": "BREAKFAST",
+    "ingredients": [
+      "2 tbsp suji (semolina)",
+      "2 tbsp makhana (fox nuts), roasted and crushed",
+      "1 cup water",
+      "½ cup milk (optional)",
+      "¼ tsp ghee"
+    ],
+    "preparation": "1. Roast makhana in a dry pan until lightly golden; crush into coarse powder. 2. In a saucepan, bring water to a boil. 3. Whisk in suji gradually to avoid lumps; cook for 3-4 minutes until thickened. 4. Add milk (if using) and continue stirring. 5. Stir in crushed makhana and ghee; cook for another minute. 6. Cool to safe temperature (≈37°C) before serving. No added salt or sugar.",
+    "nutrition": {
+      "calories": 110,
+      "protein_g": 3.5,
+      "carbs_g": 20,
+      "fat_g": 3.5,
+      "notes": "Provides iron from makhana, energy from suji, and calcium from milk/ghee. Ensure Makhana is fully softened for easy swallowing."
+    },
+    "source": "Adapted from @zakariyaeats and @sehatwali_maa"
+  },
+  {
+    "id": "vegetable_khichdi",
+    "name": "Vegetable Khichdi",
+    "ageMonths": 9,
+    "mealType": "LUNCH",
+    "ingredients": [
+      "¼ cup short‑grain rice",
+      "¼ cup split moong dal",
+      "Mixed vegetables (carrot, beans, peas)",
+      "Water",
+      "Pinch of turmeric"
+    ],
+    "preparation": "Rinse rice and dal. Cook with vegetables, water, and turmeric until very soft (≈20 min). Mash lightly and cool.",
+    "nutrition": {
+      "calories": 120,
+      "protein_g": 5.5,
+      "carbs_g": 22,
+      "fat_g": 0.5,
+      "notes": "Complete meal with carbs, protein, and veggies; turmeric for flavor."
+    },
+    "source": "https://www.mylittlemoppet.com/vegetable-khichdi-recipe-babies/"
+  },
+  {
+    "id": "bajra_moong_dal_khichdi_10",
+    "name": "Bajra Moong Dal Khichdi (10‑Month)",
+    "ageMonths": 10,
+    "mealType": "BREAKFAST",
+    "ingredients": [
+      "¼ cup bajra flour",
+      "¼ cup split moong dal",
+      "Mixed vegetables (carrot, peas)",
+      "Water",
+      "Pinch of cumin"
+    ],
+    "preparation": "Rinse bajra flour and dal. Cook with vegetables, water, and cumin until soft (≈20 min). Mash lightly and cool.",
+    "nutrition": {
+      "calories": 115,
+      "protein_g": 5.8,
+      "carbs_g": 22.5,
+      "fat_g": 0.5,
+      "notes": "Fiber‑rich and easy to digest; cumin aids digestion."
+    },
+    "source": "https://www.mylittlemoppet.com/bajra-moong-dal-khichdi-recipe/"
+  },
+  {
+    "id": "carrot_spinach_puree_10",
+    "name": "Carrot Spinach Puree",
+    "ageMonths": 10,
+    "mealType": "DINNER",
+    "ingredients": [
+      "½ carrot (peeled & diced)",
+      "¼ cup spinach leaves"
+    ],
+    "preparation": "Steam carrot and spinach until tender (≈5 min). Blend with a splash of water until smooth. Cool before serving.",
+    "nutrition": {
+      "calories": 45,
+      "protein_g": 2.5,
+      "carbs_g": 10,
+      "fat_g": 0.2,
+      "notes": "Rich in vitamin A, C, and folate."
+    },
+    "source": "https://www.mylittlemoppet.com/carrot-spinach-puree-recipe/"
+  },
+  {
+    "id": "lentil_sweet_potato_soup_10",
+    "name": "Lentil Sweet Potato Soup",
+    "ageMonths": 10,
+    "mealType": "DINNER",
+    "ingredients": [
+      "¼ cup red lentils (masoor dal)",
+      "½ sweet potato (peeled & cubed)",
+      "Water",
+      "Pinch of cumin"
+    ],
+    "preparation": "Rinse lentils. Cook with sweet potato, water, and cumin until lentils and potato are very soft (≈15 min). Blend lightly for smoother texture, then cool.",
+    "nutrition": {
+      "calories": 100,
+      "protein_g": 6,
+      "carbs_g": 20,
+      "fat_g": 0.3,
+      "notes": "Iron from lentils; sweet potato provides vitamin A and fiber."
+    },
+    "source": "https://www.mylittlemoppet.com/lentil-sweet-potato-soup-recipe/"
+  },
+  {
+    "id": "makhana_sweet_porridge",
+    "name": "Makhana Sweet Porridge",
+    "ageMonths": 10,
+    "mealType": "BREAKFAST",
+    "ingredients": [
+      "¼ cup makhana (fox nuts), roasted",
+      "1 cup milk (breast milk, formula, or whole milk)",
+      "½ tsp jaggery (optional, if baby >12 months)",
+      "¼ tsp ghee"
+    ],
+    "preparation": "1. Roast makhana until golden; crush lightly. 2. In a saucepan, heat milk. 3. Add crushed makhana and stir until soft and porridge-like (≈10 minutes). 4. Add ghee and optional jaggery for sweetness (if age permits). 5. Cool to safe temperature before serving.",
+    "nutrition": {
+      "calories": 115,
+      "protein_g": 4,
+      "carbs_g": 18,
+      "fat_g": 3.5,
+      "notes": "Provides protein and calcium; ensure makhana is fully softened."
+    },
+    "source": "Adapted from @zakariyaeats"
+  },
+  {
+    "id": "pineapple_carrot_soup_10",
+    "name": "Pineapple Carrot Soup",
+    "ageMonths": 10,
+    "mealType": "LUNCH",
+    "ingredients": [
+      "¼ cup pineapple chunks (fresh)",
+      "¼ cup carrots (peeled & diced)",
+      "Water"
+    ],
+    "preparation": "Boil pineapple and carrots together until soft (≈10 min). Blend with a splash of water until smooth. Cool before serving.",
+    "nutrition": {
+      "calories": 78,
+      "protein_g": 0.9,
+      "carbs_g": 19.5,
+      "fat_g": 0.2,
+      "notes": "Bromelain in pineapple aids digestion; carrots add beta‑carotene."
+    },
+    "source": "https://www.mylittlemoppet.com/pineapple-carrot-puree-recipe/"
+  },
+  {
+    "id": "ragi_amaranth_porridge",
+    "name": "Ragi Amaranth Porridge",
+    "ageMonths": 10,
+    "mealType": "DINNER",
+    "ingredients": [
+      "¼ cup ragi flour",
+      "¼ cup amaranth flour (or amaranth grain, ground)",
+      "1 cup water",
+      "½ cup milk",
+      "¼ tsp ghee",
+      "Pinch of cardamom (optional)"
+    ],
+    "preparation": "1. Whisk ragi and amaranth flours into warm milk until smooth. 2. Add water and bring to a gentle boil, stirring continuously. 3. Cook for 5-7 minutes until thickened. 4. Stir in ghee and optional cardamom. 5. Cool to safe temperature (≈37°C) before serving. No added salt or sugar.",
+    "nutrition": {
+      "calories": 105,
+      "protein_g": 3.2,
+      "carbs_g": 19,
+      "fat_g": 2.5,
+      "notes": "Rich in calcium (ragi) and iron (amaranth); ghee adds healthy fats."
+    },
+    "source": "Adapted from @zakariyaeats and @sehatwali_maa"
+  },
+  {
+    "id": "ragi_pancakes_10",
+    "name": "Ragi Pancakes (10‑Month)",
+    "ageMonths": 10,
+    "mealType": "BREAKFAST",
+    "ingredients": [
+      "2 tbsp ragi flour",
+      "¼ cup milk (breastmilk or formula)",
+      "¼ cup water",
+      "Pinch of cinnamon (optional)"
+    ],
+    "preparation": "Whisk ragi flour, milk, and water to a smooth batter. Heat a non‑stick skillet, pour small circles, cook until bubbles form (≈2 min each side). Cool before serving.",
+    "nutrition": {
+      "calories": 90,
+      "protein_g": 2.8,
+      "carbs_g": 15,
+      "fat_g": 1.2,
+      "notes": "Soft texture suitable for self‑feeding; cinnamon adds flavor without sugar."
+    },
+    "source": "https://www.mylittlemoppet.com/ragi-pancakes-recipe-babies/"
+  },
+  {
+    "id": "tomato_khichdi_10",
+    "name": "Tomato Khichdi (10‑Month)",
+    "ageMonths": 10,
+    "mealType": "LUNCH",
+    "ingredients": [
+      "¼ cup short‑grain rice",
+      "¼ cup split moong dal",
+      "2 small tomatoes (chopped)",
+      "Water",
+      "Pinch of turmeric"
+    ],
+    "preparation": "Rinse rice and dal. Cook with tomatoes, water, and turmeric until soft (≈15 min). Mash lightly and cool.",
+    "nutrition": {
+      "calories": 118,
+      "protein_g": 5.2,
+      "carbs_g": 21,
+      "fat_g": 0.5,
+      "notes": "Lycopene-rich; provides balanced carbs and protein."
+    },
+    "source": "https://www.mylittlemoppet.com/tomato-khichdi-recipe-babies/"
+  },
+  {
+    "id": "carrot_beetroot_soup_11",
+    "name": "Carrot Beetroot Soup",
+    "ageMonths": 11,
+    "mealType": "DINNER",
+    "ingredients": [
+      "½ carrot (peeled & diced)",
+      "½ beetroot (peeled & diced)",
+      "Water"
+    ],
+    "preparation": "Boil carrot and beetroot together until tender (≈10 min). Blend with a splash of water until smooth. Cool before serving.",
+    "nutrition": {
+      "calories": 55,
+      "protein_g": 0.9,
+      "carbs_g": 13.5,
+      "fat_g": 0.1,
+      "notes": "High in iron and antioxidants; vibrant colour appeals to babies."
+    },
+    "source": "https://www.mylittlemoppet.com/carrot-beetroot-soup-recipe/"
+  },
+  {
+    "id": "lentil_vegetable_soup_11",
+    "name": "Lentil Vegetable Soup",
+    "ageMonths": 11,
+    "mealType": "LUNCH",
+    "ingredients": [
+      "¼ cup split red lentils (masoor dal)",
+      "Mixed vegetables (carrot, beans, peas)",
+      "Water",
+      "Pinch of turmeric"
+    ],
+    "preparation": "Rinse lentils. Cook with vegetables, water, and turmeric until lentils and veggies are very soft (≈15 min). Mash lightly and cool.",
+    "nutrition": {
+      "calories": 95,
+      "protein_g": 5.5,
+      "carbs_g": 15,
+      "fat_g": 0.3,
+      "notes": "Plant protein and fiber; turmeric for anti‑inflammatory benefits."
+    },
+    "source": "https://www.mylittlemoppet.com/lentil-vegetable-soup-recipe/"
+  },
+  {
+    "id": "mashed_papaya_11",
+    "name": "Mashed Papaya",
+    "ageMonths": 11,
+    "mealType": "DINNER",
+    "ingredients": [
+      "½ ripe papaya (peeled & diced)"
+    ],
+    "preparation": "Steam papaya pieces until soft (≈6 min). Mash with a fork until smooth. Cool to room temperature before serving.",
+    "nutrition": {
+      "calories": 72,
+      "protein_g": 0.5,
+      "carbs_g": 19,
+      "fat_g": 0.1,
+      "notes": "Natural sweetness; provides vitamin C and folate."
+    },
+    "source": "https://www.mylittlemoppet.com/papaya-puree-recipe-babies/"
+  },
+  {
+    "id": "plain_pongal_11",
+    "name": "Plain Pongal",
+    "ageMonths": 11,
+    "mealType": "BREAKFAST",
+    "ingredients": [
+      "¼ cup rice",
+      "¼ cup split moong dal",
+      "Water",
+      "Pinch of cumin"
+    ],
+    "preparation": "Rinse rice and dal. Cook with water until soft (≈15 min). Finish with a pinch of cumin, mix well, and cool.",
+    "nutrition": {
+      "calories": 115,
+      "protein_g": 5,
+      "carbs_g": 20,
+      "fat_g": 0.5,
+      "notes": "Comforting and easy to digest; cumin adds flavor."
+    },
+    "source": "https://www.mylittlemoppet.com/plain-pongal-recipe-babies/"
+  },
+  {
+    "id": "sprouted_sathumaavu_porridge_11",
+    "name": "Sprouted Sathumaavu Porridge",
+    "ageMonths": 11,
+    "mealType": "BREAKFAST",
+    "ingredients": [
+      "¼ cup sprouted ragi flour",
+      "200 ml milk (breastmilk or formula)",
+      "Water (optional)"
+    ],
+    "preparation": "Whisk sprouted ragi flour into warm milk until smooth. Heat gently, stirring continuously, until thickened (≈5 min). Cool to lukewarm before serving.",
+    "nutrition": {
+      "calories": 98,
+      "protein_g": 3,
+      "carbs_g": 17,
+      "fat_g": 1.5,
+      "notes": "Sprouting increases nutrient bioavailability; good source of calcium."
+    },
+    "source": "https://www.mylittlemoppet.com/sprouted-sathumaavu-powder-recipe/"
+  },
+  {
+    "id": "sweet_potato_lentil_soup_11",
+    "name": "Sweet Potato Lentil Soup",
+    "ageMonths": 11,
+    "mealType": "LUNCH",
+    "ingredients": [
+      "¼ cup split red lentils (masoor dal)",
+      "½ sweet potato (peeled & cubed)",
+      "Water",
+      "Pinch of cumin"
+    ],
+    "preparation": "Rinse lentils. Cook with sweet potato, water, and cumin until lentils and potato are very soft (≈15 min). Blend lightly for smoother texture, then cool.",
+    "nutrition": {
+      "calories": 100,
+      "protein_g": 6,
+      "carbs_g": 20,
+      "fat_g": 0.3,
+      "notes": "Iron from lentils; sweet potato adds vitamin A and fiber."
+    },
+    "source": "https://www.mylittlemoppet.com/lentil-sweet-potato-soup-recipe/"
+  },
+  {
+    "id": "cheesy_potato_12",
+    "name": "Cheesy Potato Mash",
+    "ageMonths": 12,
+    "mealType": "DINNER",
+    "ingredients": [
+      "½ potato (peeled & cubed)",
+      "½ tsp paneer (soft, unsalted) crumbled",
+      "Water"
+    ],
+    "preparation": "Steam potato until tender (≈8 min). Mash with a fork, stir in crumbled paneer, mix well, and cool.",
+    "nutrition": {
+      "calories": 85,
+      "protein_g": 3.5,
+      "carbs_g": 15,
+      "fat_g": 1.5,
+      "notes": "Dairy adds calcium; potato provides potassium."
+    },
+    "source": "https://www.mylittlemoppet.com/cheesy-potato-mash-recipe/"
+  },
+  {
+    "id": "dry_fruit_nut_powder",
+    "name": "Dry Fruit and Nut Powder Mix",
+    "ageMonths": 12,
+    "mealType": "BREAKFAST",
+    "ingredients": [
+      "1 tbsp almond powder (finely ground, ensuring no whole pieces)",
+      "1 tbsp cashew powder (finely ground)",
+      "1 tbsp pumpkin seed powder",
+      "2 tbsp ragi flour",
+      "Water (as needed)",
+      "¼ tsp ghee"
+    ],
+    "preparation": "1. Ensure all nuts and seeds are fully roasted and ground to a fine powder to prevent choking. 2. Mix powders together in a bowl. 3. When serving, stir 1-2 teaspoons of the powder into warm milk or water to achieve a thin porridge consistency. 4. Add ghee and mix well. 5. Cool to safe temperature before feeding. No added salt or sugar.",
+    "nutrition": {
+      "calories": 120,
+      "protein_g": 5,
+      "carbs_g": 16,
+      "fat_g": 5,
+      "notes": "Provides healthy fats, protein, and micronutrients; ensure powder is fine and well-tolerated."
+    },
+    "source": "Adapted from @sehatwali_maa and @zakariyaeats"
+  },
+  {
+    "id": "idli_with_ghee_12",
+    "name": "Idli with Ghee",
+    "ageMonths": 12,
+    "mealType": "BREAKFAST",
+    "ingredients": [
+      "2 idli (steamed)",
+      "½ tsp ghee"
+    ],
+    "preparation": "Steam idlis until fluffy. Place on a plate, melt ghee slightly and drizzle over idlis. Serve at room temperature.",
+    "nutrition": {
+      "calories": 70,
+      "protein_g": 1.4,
+      "carbs_g": 9,
+      "fat_g": 2,
+      "notes": "Soft texture; ghee adds healthy fats and flavor."
+    },
+    "source": "https://www.mylittlemoppet.com/idli-recipe-babies/"
+  },
+  {
+    "id": "paneer_vegetable_upma_12",
+    "name": "Paneer Vegetable Upma",
+    "ageMonths": 12,
+    "mealType": "LUNCH",
+    "ingredients": [
+      "¼ cup semolina (sooji)",
+      "¼ cup paneer (soft, unsalted, crumbled)",
+      "Mixed vegetables (carrot, peas)",
+      "Water",
+      "Pinch of cumin"
+    ],
+    "preparation": "Roast semolina lightly. Add water, cumin, and vegetables; cook until semolina is soft. Stir in paneer until warmed through. Cool to safe temperature.",
+    "nutrition": {
+      "calories": 125,
+      "protein_g": 7,
+      "carbs_g": 15,
+      "fat_g": 3.5,
+      "notes": "Calcium‑rich paneer; semolina provides easy carbs."
+    },
+    "source": "https://www.mylittlemoppet.com/paneer-upma-recipe-babies/"
+  },
+  {
+    "id": "ragi_malt_milk_12",
+    "name": "Ragi Malt with Milk",
+    "ageMonths": 12,
+    "mealType": "BREAKFAST",
+    "ingredients": [
+      "2 tbsp ragi flour",
+      "200 ml milk (breastmilk or formula)",
+      "½ tsp ghee",
+      "Pinch of cardamom (optional)"
+    ],
+    "preparation": "Whisk ragi flour into warm milk until smooth. Heat gently, stirring, until thickened (≈5 min). Stir in ghee and cardamom, mix well, and cool to safe temperature.",
+    "nutrition": {
+      "calories": 105,
+      "protein_g": 3.2,
+      "carbs_g": 18,
+      "fat_g": 2.5,
+      "notes": "Calcium‑rich; cardamom adds gentle flavor without sugar."
+    },
+    "source": "https://www.mylittlemoppet.com/ragi-malt-milk-recipe/"
+  },
+  {
+    "id": "soft_cooked_beans_rice_12",
+    "name": "Soft Cooked Beans & Rice",
+    "ageMonths": 12,
+    "mealType": "DINNER",
+    "ingredients": [
+      "¼ cup short‑grain rice",
+      "¼ cup split moong dal (or any soft bean)",
+      "Water"
+    ],
+    "preparation": "Rinse rice and dal. Cook together with water until both are very soft and mashable (≈30 min). Mash lightly and cool to safe temperature.",
+    "nutrition": {
+      "calories": 110,
+      "protein_g": 4.5,
+      "carbs_g": 20,
+      "fat_g": 0.3,
+      "notes": "Gentle protein source; easy to digest for toddlers."
+    },
+    "source": "https://www.mylittlemoppet.com/soft-cooked-beans-rice-recipe/"
+  },
+  {
+    "id": "vegetable_dal_rice_12",
+    "name": "Vegetable Dal Rice",
+    "ageMonths": 12,
+    "mealType": "LUNCH",
+    "ingredients": [
+      "¼ cup short‑grain rice",
+      "¼ cup split moong dal",
+      "Mixed vegetables (carrot, beans, peas)",
+      "Water",
+      "Pinch of turmeric"
+    ],
+    "preparation": "Rinse rice and dal. Cook with vegetables, water, and turmeric until everything is very soft (≈20 min). Mash lightly for easier swallowing.",
+    "nutrition": {
+      "calories": 130,
+      "protein_g": 6,
+      "carbs_g": 22,
+      "fat_g": 0.6,
+      "notes": "Balanced meal with carbs, protein, and veggies; turmeric for flavor."
+    },
+    "source": "https://www.mylittlemoppet.com/vegetable-dal-rice-recipe/"
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "name": "Ragi Porridge",
+  "ingredients": [
+    "¼ cup ragi flour (finger millet)",
+    "½ cup water",
+    "¼ cup milk (breast milk, formula, or whole milk if baby is >12 months)",
+    "½ tsp ghee (optional, for extra calories and flavor)",
+    "Pinch of cardamom (optional, aids digestion)"
+  ],
+  "preparation": "1. Rinse the ragi flour briefly under running water. 2. In a saucepan, bring the water to a gentle boil. 3. Whisk the ragi flour into the boiling water gradually, ensuring a smooth consistency without lumps. 4. Reduce the heat to low, add milk, and continue stirring for 5‑7 minutes until the porridge thickens and becomes smooth. 5. Stir in ghee and optional cardamom for added flavor and nutrition. 6. Allow the porridge to cool to a safe temperature (≈37 °C) before serving to the baby. 7. Optional: top with a tiny drizzle of extra ghee or a pinch of finely grated fruit for variety.",
+  "nutrition": {
+    "calories": 92,
+    "protein_g": 2.8,
+    "carbs_g": 18.5,
+    "fat_g": 2.8,
+    "notes": "Provides calcium, iron, and fiber. Ghee adds healthy fats; cardamom supports digestion. Adjust consistency with more water or milk as needed."
+  },
+  "source": "Adapted from Indian baby food guidelines",
+  "age_range": "6+ months"
+}

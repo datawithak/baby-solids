@@ -1,0 +1,20 @@
+{
+  "name": "Baby Power Veggie Omelet",
+  "ingredients": [
+    "1 large egg",
+    "1 teaspoon butter (unsalted)",
+    "1 tablespoon finely chopped spinach",
+    "1 teaspoon finely chopped onion (optional, if introduced)",
+    "Pinch of nutritional yeast (optional, for flavor)"
+  ],
+  "preparation": "Melt butter in a non-stick pan over low heat. Add onion (if using) and sauté until soft. Add spinach and cook until wilted. Beat the egg in a bowl, pour into the pan, and scramble gently until fully cooked. Cool to safe temperature before serving. Optional: sprinkle a pinch of nutritional yeast for extra B-vitamins. Ensure no added salt or strong spices.",
+  "nutrition": {
+    "calories": 110,
+    "protein_g": 7,
+    "carbs_g": 2,
+    "fat_g": 9,
+    "notes": "Provides protein and iron from egg and spinach. Nutritional yeast adds B-vitamins. No added salt."
+  },
+  "source": "https://www.ahealthysliceoflife.com/2012/07/11/munchkin-meals-breakfast/",
+  "age_range": "8+ months"
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Mango Puree (Baby Friendly)",
+  "ingredients": [
+    "1 ripe mango (about 1 cup diced chunks)",
+    "Water (as needed to adjust consistency)"
+  ],
+  "preparation": "Peel and dice the mango. Place chunks in a blender or food processor. Blend until smooth, adding a splash of water if needed to reach a thin, spoonable consistency. No added sugar or salt. Serve at room temperature.",
+  "nutrition": {
+    "calories": 50,
+    "protein_g": 1,
+    "carbs_g": 12,
+    "fat_g": 0.3,
+    "notes": "High in vitamin A and vitamin C; easy to digest. Can be mixed with breast milk, formula, or yogurt."
+  },
+  "source": "https://www.mjandhungryman.com/mango-puree/",
+  "age_range": "6+ months"
+}

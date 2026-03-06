@@ -1,0 +1,19 @@
+{
+  "name": "Makhana Sweet Porridge",
+  "ingredients": [
+    "¼ cup makhana (fox nuts), roasted",
+    "1 cup milk (breast milk, formula, or whole milk)",
+    "½ tsp jaggery (optional, if baby >12 months)",
+    "¼ tsp ghee"
+  ],
+  "preparation": "1. Roast makhana until golden; crush lightly. 2. In a saucepan, heat milk. 3. Add crushed makhana and stir until soft and porridge-like (≈10 minutes). 4. Add ghee and optional jaggery for sweetness (if age permits). 5. Cool to safe temperature before serving.",
+  "nutrition": {
+    "calories": 115,
+    "protein_g": 4.0,
+    "carbs_g": 18,
+    "fat_g": 3.5,
+    "notes": "Provides protein and calcium; ensure makhana is fully softened."
+  },
+  "source": "Adapted from @zakariyaeats",
+  "age_range": "10+ months"
+}

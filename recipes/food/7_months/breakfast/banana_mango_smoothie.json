@@ -1,0 +1,19 @@
+{
+  "name": "Banana Mango Smoothie",
+  "ingredients": [
+    "½ ripe banana",
+    "½ cup mango pulp (fresh or frozen, thawed)",
+    "¼ cup milk (breast milk, formula, or whole milk)",
+    "¼ tsp ghee (optional)"
+  ],
+  "preparation": "1. Peel and mash banana in a bowl. 2. Add mango pulp and milk; blend or mash until smooth. 3. If using, stir in ghee for extra calories. 4. Ensure the mixture is smooth and free of chunks. 5. Serve at a safe temperature (≈37 °C).",
+  "nutrition": {
+    "calories": 105,
+    "protein_g": 1.8,
+    "carbs_g": 25,
+    "fat_g": 2.5,
+    "notes": "Rich in vitamin A, vitamin C, potassium, and natural sugars. No added sugar; natural sweetness from fruits."
+  },
+  "source": "Adapted from @zakariyaeats fruit puree ideas",
+  "age_range": "7+ months"
+}

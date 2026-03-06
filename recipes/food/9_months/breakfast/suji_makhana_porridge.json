@@ -1,0 +1,20 @@
+{
+  "name": "Suji Makhana Porridge",
+  "ingredients": [
+    "2 tbsp suji (semolina)",
+    "2 tbsp makhana (fox nuts), roasted and crushed",
+    "1 cup water",
+    "½ cup milk (optional)",
+    "¼ tsp ghee"
+  ],
+  "preparation": "1. Roast makhana in a dry pan until lightly golden; crush into coarse powder. 2. In a saucepan, bring water to a boil. 3. Whisk in suji gradually to avoid lumps; cook for 3-4 minutes until thickened. 4. Add milk (if using) and continue stirring. 5. Stir in crushed makhana and ghee; cook for another minute. 6. Cool to safe temperature (≈37°C) before serving. No added salt or sugar.",
+  "nutrition": {
+    "calories": 110,
+    "protein_g": 3.5,
+    "carbs_g": 20,
+    "fat_g": 3.5,
+    "notes": "Provides iron from makhana, energy from suji, and calcium from milk/ghee. Ensure Makhana is fully softened for easy swallowing."
+  },
+  "source": "Adapted from @zakariyaeats and @sehatwali_maa",
+  "age_range": "9+ months"
+}
